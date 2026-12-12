@@ -178,6 +178,13 @@ try {
       "home": [
         {
           "type": "video",
+          "src": "videos/webm/flipside-promo-15s-9x16.webm",
+          "poster": "videos/webp/flipside_icon-512.webp",
+          "title": "Flipside Mobile App ",
+          "alt": "Flipside Mobile App demo"
+        },
+        {
+          "type": "video",
           "src": "videos/webm/snapthelook_me_web.webm",
           "poster": "videos/webp/snapthelook.webp",
           "title": "Bitmoji Snap The Look Lens",
@@ -203,13 +210,6 @@ try {
           "poster": "videos/webp/running.webp",
           "title": "Bitmoji Adoption Lens, Running",
           "alt": "Bitmoji Adoption Lens Running demo, on the left user without Bitmoji would see a no traits avatar, on the right user with Bitmoji would see their Bitmoji"
-        },
-        {
-          "type": "video",
-          "src": "videos/webm/spookyseason.webm",
-          "poster": "videos/webp/spookyseason.webp",
-          "title": "Bitmoji Spooky Season Lens",
-          "alt": "Bitmoji Spooky Season Lens demo"
         },
         {
           "type": "video",
