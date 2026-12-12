@@ -374,34 +374,39 @@ try {
         {
           "id": "awards",
           "title": "Awards",
-          "items": [
+          "blocks": [
             {
-              "text": "Snap Inc. Annual Design Challenge, Winner",
-              "year": "2024"
-            },
-            {
-              "text": "Oculus Launch Pad Program, VR experience “Noodles”",
-              "year": "2017"
-            },
-            {
-              "text": "Card Walker Motion Picture Fellowship",
-              "year": "2017"
-            },
-            {
-              "text": "Merit Award, Say It in Eight Student Film Festival, “Hot Chocolate”",
-              "year": "2016"
-            },
-            {
-              "text": "Vincent E. DeFrances Scholarship in Animation",
-              "year": "2016"
-            },
-            {
-              "text": "Matt Groening Production Fellowship in Animation, “General Dupont Doing Laundry”",
-              "year": "2016"
-            },
-            {
-              "text": "Matt Groening Production Fellowship in Animation, “Hot Chocolate”",
-              "year": "2015"
+              "type": "list",
+              "items": [
+                {
+                  "text": "Snap Inc. Annual Design Challenge, Winner",
+                  "year": ""
+                },
+                {
+                  "text": "Oculus Launch Pad Program, VR experience “Noodles”",
+                  "year": ""
+                },
+                {
+                  "text": "Card Walker Motion Picture Fellowship",
+                  "year": ""
+                },
+                {
+                  "text": "Merit Award, Say It in Eight Student Film Festival, “Hot Chocolate”",
+                  "year": ""
+                },
+                {
+                  "text": "Vincent E. DeFrances Scholarship in Animation",
+                  "year": ""
+                },
+                {
+                  "text": "Matt Groening Production Fellowship in Animation, “General Dupont Doing Laundry”",
+                  "year": ""
+                },
+                {
+                  "text": "Matt Groening Production Fellowship in Animation, “Hot Chocolate”",
+                  "year": ""
+                }
+              ]
             }
           ]
         }
