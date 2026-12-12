@@ -194,15 +194,15 @@ try {
           "type": "video",
           "src": "videos/webm/fsh_winter_web.webm",
           "poster": "videos/webp/fsh_winter.webp",
-          "title": "Bitmoji Fashion Try-on Lens, Winter",
+          "title": "Bitmoji Fashion Try-on Lens Winter",
           "alt": "Bitmoji Fashion Try-on Lens Winter theme demo"
         },
         {
           "type": "video",
-          "src": "videos/webm/yearbook_web.webm",
-          "poster": "videos/webp/yearbook.webp",
-          "title": "Bitmoji Adoption Lens, Yearbook 2025",
-          "alt": "Bitmoji Adoption Lens Yearbook 2025 demo, on the left user without Bitmoji would see themselve, on the right user with Bitmoji would see their Bitmoji"
+          "src": "videos/webm/BoyAndToy_standAlone.webm",
+          "poster": "videos/webp/boyandtoy_square.webp",
+          "title": "Boy and Toy",
+          "alt": "Boy and Toy with background replacement"
         },
         {
           "type": "video",
@@ -220,10 +220,10 @@ try {
         },
         {
           "type": "video",
-          "src": "videos/webm/thisisfine.webm",
-          "poster": "videos/webp/thisisfine.webp",
-          "title": "Bitmoji This Is Fine Lens",
-          "alt": "Bitmoji This Is Fine Lens demo"
+          "src": "videos/webm/vresh_web.webm",
+          "poster": "videos/webp/vresh_square_web.webp",
+          "title": "Vresh Commercial",
+          "alt": "Vresh Commercial video"
         },
         {
           "type": "video",
@@ -257,10 +257,10 @@ try {
         },
         {
           "type": "video",
-          "src": "videos/webm/boyandtoy_web.webm",
+          "src": "videos/webm/BoyAndToy_standAlone.webm",
           "poster": "videos/webp/boyandtoy_square.webp",
           "title": "Boy and Toy",
-          "alt": "Boy and Toy with background replacement test"
+          "alt": "Boy and Toy with background replacement"
         }
       ],
       "vfx": [
